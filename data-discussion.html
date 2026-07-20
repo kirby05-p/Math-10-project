@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Data Discussion | Poverty & Teenage Pregnancy in the Philippines &mdash; Group 6</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --primary: #E85D9E;
+  --primary-dark: #C2377A;
+  --primary-tint: rgba(232, 93, 158, 0.08);
+  --background: #F3E9D8;
+  --background-soft: #EDE0C9;
+  --surface: #FFFCF5;
+  --text: #241E1A;
+  --text-muted: #5B5148;
+  --border: rgba(43, 36, 32, 0.12);
+  --shadow-sm: 0 2px 10px rgba(43, 36, 32, 0.06);
+  --shadow-md: 0 10px 30px rgba(43, 36, 32, 0.10);
+  --radius-md: 20px;
+  --font-display: 'Manrope', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --transition: 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { font-family: var(--font-body); color: var(--text); background: var(--background); line-height: 1.7; }
+a { text-decoration: none; color: inherit; }
+h1, h2 { font-family: var(--font-display); font-weight: 800; line-height: 1.2; }
+
+.topbar {
+  position: sticky; top: 0; z-index: 100;
+  background: rgba(243, 233, 216, 0.92);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--border);
+  padding: 16px 0;
+}
+.topbar-inner {
+  max-width: 760px; margin: 0 auto; padding: 0 24px;
+  display: flex; align-items: center; justify-content: space-between;
+}
+.nav-logo { font-family: var(--font-display); font-weight: 800; font-size: 1.05rem; letter-spacing: 0.06em; color: var(--primary-dark); }
+.back-link {
+  font-size: 0.92rem; font-weight: 600; color: var(--primary-dark);
+  display: flex; align-items: center; gap: 6px; transition: color var(--transition), transform var(--transition);
+}
+.back-link:hover { color: var(--primary); transform: translateX(-3px); }
+
+.article-header { padding: 64px 24px 20px; text-align: center; }
+.eyebrow {
+  display: inline-block; font-size: 0.85rem; font-weight: 700; letter-spacing: 0.08em;
+  text-transform: uppercase; color: var(--primary-dark); margin-bottom: 12px;
+}
+.article-title { font-size: clamp(1.9rem, 4vw, 2.6rem); max-width: 700px; margin: 0 auto; color: var(--text); }
+
+.article-body { max-width: 700px; margin: 0 auto; padding: 40px 24px 100px; }
+.article-body p { color: var(--text-muted); font-size: 1.08rem; margin-bottom: 24px; }
+
+.data-ref {
+  font-weight: 700;
+  color: var(--primary-dark);
+  text-decoration: underline;
+  text-decoration-color: var(--primary);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+  transition: color var(--transition), background var(--transition);
+  padding: 0 2px;
+  border-radius: 4px;
+}
+.data-ref:hover { color: var(--primary); background: var(--primary-tint); }
+
+.note {
+  background: var(--surface); border: 1px solid var(--border); border-left: 3px solid var(--primary);
+  border-radius: 0 var(--radius-md) var(--radius-md) 0; padding: 20px 24px; margin: 32px 0;
+  box-shadow: var(--shadow-sm);
+}
+.note p { margin: 0; font-size: 0.95rem; }
+
+.footer { background: var(--text); color: rgba(255,255,255,0.85); padding: 40px 0; text-align: center; border-top: 3px solid var(--primary); }
+.footer p { font-size: 0.9rem; letter-spacing: 0.04em; }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="topbar-inner">
+    <span class="nav-logo">GROUP 6</span>
+    <a href="index.html#data-discussion" class="back-link">&larr; Back to Home</a>
+  </div>
+</div>
+
+<header class="article-header">
+  <p class="eyebrow">Section 2 &middot; Full Data Discussion</p>
+</header>
+
+<main class="article-body">
+
+  <p>The statistics and visualizations for family <a href="index.html#viz-poverty-histogram" class="data-ref">poverty incidence</a> reveal an economic landscape with high regional dispersion. The data presents a <a href="index.html#central-tendency" class="data-ref">mean poverty incidence of 15.9% and a median of 15.0%</a>. The fact that the mean slightly exceeds the median signals a rightward skew, driven by a cluster of high-poverty regions that pull the average upward. This skewness is also reflected in the data's <a href="index.html#quartiles" class="data-ref">quartiles (Q1 = 11% and Q3 = 22%)</a>, which show that the upper half of the distribution is significantly more stretched out than the lower half &mdash; the distance from the median to Q3 (7 percentage points) is nearly double the distance from Q1 to the median (4 percentage points).</p>
+
+  <p>The <a href="index.html#viz-poverty-histogram" class="data-ref">frequency distribution of poverty</a> is bimodal. One peak sits at the moderate-high range of 20.0% to 25.9% (6 regions), while a secondary peak emerges at the moderate-low range of 8.0% to 13.9% (5 regions). This reveals a socioeconomic divide across the Philippines. On one end, regions like the <a href="index.html#viz-poverty-bar" class="data-ref">National Capital Region (NCR) anchor the low-poverty cluster</a> with a baseline rate of 2.2%, supported by areas like CAR, Region III, and Region IV-A, which all sustain poverty rates below 10%. On the opposing end, the <a href="index.html#viz-poverty-bar" class="data-ref">Bangsamoro Autonomous Region in Muslim Mindanao (BARMM) anchors the high-poverty cluster</a> at a severe 28.0%, closely followed by CARAGA at 25.9%, alongside Regions V, VII, VIII, and IX, which all exceed the 20% threshold. This vast geographical spread is captured by a <a href="index.html#dispersion" class="data-ref">standard deviation of 7.4 and an exceptionally high variance of 54.5</a>, confirming that family poverty in the Philippines is highly volatile and unequally distributed across geographic boundaries.</p>
+
+  <p>On the other hand, the regional <a href="index.html#viz-pregnancy-histogram" class="data-ref">teenage pregnancy rate</a> &mdash; the percentage of young women aged 15 to 19 who have ever been pregnant &mdash; exhibits a tightly clustered, highly concentrated distribution. The data reveals an <a href="index.html#central-tendency" class="data-ref">identical mean and median of 5.8%</a>. While an identical mean and median typically hints at perfect symmetry, the histogram shows a right-skewed distribution where the apparent balance is actually the result of an anchor effect. The overwhelming majority of data points &mdash; 14 out of 17 regions &mdash; cluster tightly below an 8.0% pregnancy rate, with a heavy concentration in the 4.0% to 7.9% range (10 regions) and the 2.0% to 3.9% range (4 regions). This cluster acts as a counterweight against a few distinct regions on the upper end.</p>
+
+  <p>Specifically, <a href="index.html#viz-pregnancy-bar" class="data-ref">Region XI (Davao Region) marks the absolute peak of the data at 13.6%</a>, followed by BARMM at 10.0%. The extreme position of these regions stretches out the right tail of the distribution. The general uniformity of the remaining regions is verified by a <a href="index.html#dispersion" class="data-ref">low standard deviation of 2.2 and a small variance of 4.9</a>, along with a <a href="index.html#quartiles" class="data-ref">compact Interquartile Range (IQR) of just 2.3 percentage points</a>. Within this middle 50% of the data, regional variation is minimal, sitting almost symmetrically around the center (1.0 percentage point from Q1 to the median, and 1.3 percentage points from the median to Q3).</p>
+
+  <p>These two variables were then paired up, with the poverty incidence rate as the independent variable (X) and the teenage pregnancy rate as the dependent variable (Y). Plotting them on a <a href="index.html#viz-scatter" class="data-ref">scatter plot</a> shows a gentle upward trend, though the data points are widely dispersed around it. The <a href="index.html#viz-regression" class="data-ref">least-squares regression line</a> yields the equation Y = 0.0512X + 4.9521. The positive slope (m = 0.0512) indicates that as regional family poverty rates increase, there is a general upward trajectory in adolescent pregnancy rates; when the poverty incidence rate is zero, the expected pregnancy rate is 4.9521%. Squaring the <a href="index.html#viz-regression" class="data-ref">correlation coefficient (r = 0.171) gives a coefficient of determination of 0.0292</a>. This means only 2.92% of the total variance in regional teenage pregnancy rates can be explained by the family poverty incidence rate &mdash; the remaining 97.08% is driven by other factors and variables not captured in this study.</p>
+
+  <p>Ultimately, tying these visualizations and statistics together shows that while poverty incidence and teenage pregnancy have a slight positive relationship, regional poverty on its own is a very weak predictor of teenage pregnancy rates. The vast majority of the variance is likely shaped by distinct, localized institutional factors. These may include regional differences in reproductive healthcare access, variations in the enforcement of local sex education mandates, regional labor market opportunities for young women, and deeply rooted cultural practices.</p>
+
+</main>
+
+<footer class="footer">
+  <p>GROUP 6 &mdash; Poverty and Teenage Pregnancy in the Philippines</p>
+</footer>
+
+</body>
+</html>
