@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Conclusion & Recommendation | Poverty & Teenage Pregnancy in the Philippines &mdash; Group 6</title>
+<title>Conclusion & Recommendation | Poverty & Teenage Pregnancy in the Philippines &middot; Group 6</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -60,15 +60,56 @@ h1, h2 { font-family: var(--font-display); font-weight: 800; line-height: 1.2; }
 .article-title { font-size: clamp(1.9rem, 4vw, 2.6rem); max-width: 700px; margin: 0 auto; color: var(--text); }
 
 .article-body { max-width: 700px; margin: 0 auto; padding: 40px 24px 100px; }
+.article-body > p { color: var(--text-muted); font-size: 1.08rem; margin-bottom: 24px; }
 
 .conclusion-block {
   background: var(--surface); border: 1px solid var(--border); border-left: 3px solid var(--primary);
   border-radius: var(--radius-md); padding: 40px; box-shadow: var(--shadow-md);
   transition: box-shadow var(--transition);
+  margin-bottom: 32px;
 }
 .conclusion-block:hover { box-shadow: 0 16px 40px rgba(194, 55, 122, 0.16); }
 .conclusion-block p { color: var(--text-muted); font-size: 1.08rem; }
 .conclusion-block p + p { margin-top: 20px; }
+
+.article-subsection-title {
+  font-size: 1.35rem; margin: 48px 0 18px; color: var(--text);
+  position: relative; padding-left: 16px;
+}
+.article-subsection-title:first-of-type { margin-top: 8px; }
+.article-subsection-title::before {
+  content: ''; position: absolute; left: 0; top: 4px; bottom: 4px;
+  width: 4px; border-radius: 4px; background: var(--primary);
+}
+
+.factor-list { display: grid; gap: 16px; margin: 4px 0 36px; }
+.factor-card {
+  background: var(--surface); border: 1px solid var(--border); border-left: 3px solid var(--primary);
+  border-radius: 0 var(--radius-md) var(--radius-md) 0; padding: 26px 28px;
+  box-shadow: var(--shadow-sm); transition: box-shadow var(--transition), transform var(--transition);
+}
+.factor-card:hover { box-shadow: var(--shadow-md); transform: translateX(4px); }
+.factor-card h3 {
+  font-family: var(--font-display); font-weight: 700; font-size: 1.05rem;
+  margin-bottom: 10px; color: var(--primary-dark);
+}
+.factor-card p { color: var(--text-muted); font-size: 1rem; margin: 0; }
+
+.closing-block {
+  background: var(--primary); color: #fff; border-radius: var(--radius-md);
+  padding: 36px; margin-top: 40px; box-shadow: var(--shadow-md);
+  position: relative; overflow: hidden;
+}
+.closing-block::before {
+  content: '\201C';
+  position: absolute; top: -18px; right: 22px;
+  font-family: var(--font-display); font-size: 6rem; font-weight: 800;
+  color: rgba(255,255,255,0.14); line-height: 1; pointer-events: none;
+}
+.closing-block p {
+  color: #fff; font-size: 1.05rem; font-weight: 500;
+  position: relative; z-index: 1; margin: 0;
+}
 
 .footer { background: var(--text); color: rgba(255,255,255,0.85); padding: 40px 0; text-align: center; border-top: 3px solid var(--primary); }
 .footer p { font-size: 0.9rem; letter-spacing: 0.04em; }
@@ -89,13 +130,55 @@ h1, h2 { font-family: var(--font-display); font-weight: 800; line-height: 1.2; }
 </header>
 
 <main class="article-body">
+
   <div class="conclusion-block">
-    <p>Conclusion here</p>
+    <p>In conclusion, while the data initially reveals a positive linear relationship between regional family poverty incidence and teenage pregnancy rates across the regions in the Philippines, this relationship is weak, accounting for only 2.92% of the total variance. The presence of regional anomalies such as Region V maintaining the nation's lowest adolescent pregnancy rate despite high poverty, and Region XI surging to the highest pregnancy rate despite moderate poverty, proves that poverty incidence among families is not the primary driver of adolescent pregnancy. Furthermore, Raymundo (2017) pointed out that adolescent pregnancy is impacted by a mixture of socioeconomic, family, and environmental factors. Household variables, parental supervision, peer ties, and community conditions can influence reproductive behavior. Poverty increases vulnerability, but these data imply that teenage pregnancy is not solely explained by poverty, but by a multiplicity of interacting social variables.</p>
   </div>
+
+  <p>With the data analysis suggesting that poverty alone is a weak predictor of adolescent pregnancy, the group has explored other available resources to determine additional factors that further explain and reflect the variance, or spread, of teenage pregnancies across different regions of the country:</p>
+
+  <h2 class="article-subsection-title">Other Contributing Factors</h2>
+  <div class="factor-list">
+    <div class="factor-card">
+      <h3>Social Media Connectivity</h3>
+      <p>In the research conducted by Manzanilla et al.(2024), their data revealed that an individual's lifestyle is a significant factor in their engagement in sexual activities, such as utilizing social media, viewing romantic or pornographic films, and clothing preferences that result in unwanted sexual advances. The majority of teen respondents admitted to occasionally engaging with pornographic material to satisfy their sexual urges, and participants believed their capacity to control these urges was tied to their sexual maturity. Adult content remains accessible to some teenagers, which for some puts pressure on the sexual activity of female teens. Furthermore, social networking platforms contribute to teen pregnancies by being a common avenue for young people to interact and connect with potential partners.</p>
+    </div>
+
+    <div class="factor-card">
+      <h3>Peer Influence</h3>
+      <p>Apart from social media, Western culture, curiosity, and peer pressure also influence the heightened rate of teenage pregnancy. As young people enter adolescence, they enter their experimental stage wherein they start to face hormonal changes and be influenced by peer pressure (Partlow, 2024). Peer pressure is considered to pose a significant impact on the sexual conduct of adolescents, especially female teens, as they are often subject to social pressure and encouragement to engage in sexual activities. In line with this, another study, &ldquo;Kids Having Kids: Perspectives of Adolescents and Young Adults of Los Ba&ntilde;os, Laguna, Philippines on Teenage Pregnancy,&rdquo; similarly found that the most agreed-upon statement among respondents was that they normally access the internet to get sex-related information. Accessing the internet and utilizing Information and Communications Technology (ICT) serves as a pastime activity for many, which in turn encourages its audience, teenagers, to engage in similar activities that they watch or read about online.</p>
+    </div>
+
+    <div class="factor-card">
+      <h3>Family Dynamics and Parental Supervision</h3>
+      <p>Another frequently cited cause of teenage pregnancy is the lack of parental guidance. Data from focus group discussions showed many participants sharing how they are not able to spend enough time with their parents, which pushes these children to seek affection outside of their homes. In the Philippines, especially among conservative households, sex-related discussions are treated as taboo, meaning many Filipino children are not given the space to openly communicate and address their curiosity about sexuality because of the traditional narrative that sex is only for married couples to know. While parents tend to focus on their child's abstinence from sexual activities, children are often not educated nor properly oriented about sex, and when they do learn, it is usually from and around their partners, peers, and various media sources (Ventanilla &amp; Villaruel, 2022). In a forum on teenage pregnancy, Dr. Estacion stated that &ldquo;the responsibility of educating young girls about early pregnancy sits primarily with the parents. However, many transfer this responsibility to teachers&rdquo; (Partlow, 2024). Parental guidance for adolescents is reported to be a strong indicator in preventing unwanted and early pregnancy (Ventanilla &amp; Villaruel, 2022).</p>
+    </div>
+
+    <div class="factor-card">
+      <h3>Inadequate Knowledge on Sex</h3>
+      <p>A low socioeconomic class can raise the chance of poor pregnancy outcomes. Poverty increases the risks faced by an individual, since they are more likely to be situated in circumstances that include inadequate nutrition, pollution, increased stress, and lack of access to healthcare services, among other things. Moreover, individuals in low and lower-middle income countries obtain a lower level of education compared to those living in higher-income regions, and most teenagers coming from a low socioeconomic background have inadequate knowledge concerning sexual topics (Gutierrez et al., 2022). Schools and education also hold a vital role in the prevention of teenage pregnancy (HealthCore Clinic, 2023). Comparing teenage pregnancy trends by educational attainment, pregnancy was more likely to occur among those with only secondary or lower education than those with higher education (Habito et al., 2019).</p>
+    </div>
+
+    <div class="factor-card">
+      <h3>Sexual Coercion and Gender Inequality</h3>
+      <p>Teenage pregnancy in the Philippines is also attributed to abuse or forced sex. The Philippines is one of the world's hotbeds for sexual exploitation and abuse. Previously conducted observations on recorded teenage pregnancies revealed that most teenage mothers were impregnated by males older than them (Lalu, 2020). A separate study found that 72% of its sample reported that their first sexual experience was unwanted, elevating the likelihood of unintended pregnancy compared to those whose sexual debut was wanted. Furthermore, beliefs and culture have also contributed to normalizing power imbalances within relationships, which in return potentially increases the risk of sexual coercion and abuse, especially in situations where women have little to no choice but to submit to manipulative or coercive male partners (Habito et al., 2021). This portion also highlights how gender imbalance or inequality contributes to the growing rate of pregnant teenagers.</p>
+    </div>
+  </div>
+
+  <h2 class="article-subsection-title">Recommendations</h2>
+  <p>To address these regional challenges effectively, local government units and communities should deploy targeted interventions, such as strengthening Comprehensive Sex Education (CSE) programs, expanding youth-friendly reproductive health services, and benchmarking successful local frameworks like those in Region V, to protect adolescents regardless of regional poverty levels.</p>
+
+  <h2 class="article-subsection-title">Directions for Future Research</h2>
+  <p>Moving forward, future studies should utilize larger sample sizes beyond aggregated regional data, such as provincial or individual-level datasets, to prevent ecological fallacies and capture more nuanced trends. Furthermore, researchers and policymakers must integrate other critical socio-cultural and behavioral factors into their models, including the factors mentioned such as Social Media Connectivity, Peer Influence, Family Dynamics and Parental Supervision, Inadequate Knowledge on Sex, and the systemic impacts of Sexual Coercion and Gender Inequality. This is to map out and address the remaining 97% of unexplained variance driving adolescent pregnancy across the country.</p>
+
+  <div class="closing-block">
+    <p>Ultimately, while a number of studies have associated poverty and adolescent pregnancy, the relationship is complex. Poverty alone cannot explain why certain areas have higher levels of teenage pregnancy than others. Other factors such as educational achievement, cultural norms, access to reproductive health services, home environment, religious influences, and gender inequity also play key roles in shaping teenage reproductive outcomes. The cumulative effect of these several factors suggests that poverty may play a role in adolescent pregnancy, but is not the entire cause. These larger influences are key to understanding, so as to create interventions that address root causes rather than just one contributing factor.</p>
+  </div>
+
 </main>
 
 <footer class="footer">
-  <p>GROUP 6 &mdash; Poverty and Teenage Pregnancy in the Philippines</p>
+  <p>GROUP 6 &middot; Poverty and Teenage Pregnancy in the Philippines</p>
 </footer>
 
 </body>
